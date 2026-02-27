@@ -8,6 +8,8 @@ class MyColors {
   static const Color red = Color(0xffF44336);
   static const Color splashOrange = Color(0xFFFF7A5C);
   static const Color splashPink = Color(0xFFFF4E8B);
+  static const Color green = Color(0xFF00A63E);
+  static const Color bgColor = Color(0xFFFEEEEF);
 }
 
 class MyGradients {
